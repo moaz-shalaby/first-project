@@ -1,0 +1,121 @@
+html {
+    background-image: url('background.webp');
+    box-sizing: border-box;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway&display=swap');
+
+* {
+    box-sizing: inherit;
+    font-family: 'Raleway', sans-serif;
+}
+
+body {
+    background: rgba(255, 255, 255, 0.74);
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
+    font-family: 'Raleway', sans-serif;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1,
+p {
+    text-align: center;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin: 1em 0 .2em;
+}
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: .3em;
+    font-size: 20px;
+    background-color: #fbfbfb;
+    border: solid 1px #CCC;
+    resize: vertical;
+    border-radius: 10px;
+    transition: border-color .3s, box-shadow .3s, transform .2s;
+}
+
+/* Hover & focus effects for form fields */
+input:hover,
+select:hover,
+textarea:hover {
+    border-color: rgb(27, 44, 141);
+    box-shadow: 0 0 8px rgba(27, 44, 141, 0.4);
+    transform: scale(1.01);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: indigo;
+    box-shadow: 0 0 10px rgba(75, 0, 130, 0.5);
+    outline: none;
+}
+
+input[type="email"],
+input[type="tel"] {
+    margin-bottom: 1em;
+}
+
+textarea {
+    min-height: 180px;
+}
+
+select {
+    color: indigo;
+}
+
+option {
+    color: rgb(0, 0, 0);
+    background: rgb(255, 255, 255);
+}
+
+input[type=checkbox],
+input[type=radio] {
+    display: inline;
+    width: auto;
+}
+
+.inline-label {
+    display: inline;
+    width: auto;
+}
+
+input[type=submit],
+input[type=reset] {
+    background: rgb(27, 44, 141);
+    margin: 1em 0 0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    transition: all .3s ease-out;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Hover effect for buttons */
+input[type=submit]:hover,
+input[type=reset]:hover {
+    background: rgb(20, 30, 100);
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Active (click) effect */
+input[type=submit]:active,
+input[type=reset]:active {
+    transform: translateY(0) scale(0.98);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
